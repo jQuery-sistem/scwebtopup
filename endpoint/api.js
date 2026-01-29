@@ -634,9 +634,9 @@ router.get("/order/create", validateApiKey, async (req, res) => {
     let modifiedPrice = originalPrice;
 
     if (user.role === "user") {
-      modifiedPrice = originalPrice + 500;
+      modifiedPrice = originalPrice + 100;
     } else if (user.role === "reseller") {
-      modifiedPrice = originalPrice + 350;
+      modifiedPrice = originalPrice + 50;
     }
 
     if (user.saldo < modifiedPrice) {
